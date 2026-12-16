@@ -1,0 +1,18 @@
+<!-- Update CSS and Icon links -->
+<link rel="stylesheet" href="{{ url_for('static', filename='styles/styles.css') }}">
+<link rel="shortcut icon" href="{{ url_for('static', filename='images/logo.png') }}" type="image/x-icon">
+
+<!-- Update Nav links -->
+<nav>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="/login">Admin Login</a></li>
+    </ul>
+</nav>
+
+<!-- Update Image tags -->
+<img src="{{ url_for('static', filename='images/logo.png') }}" alt="Dylan Steele">
+...
+<img src="{{ url_for('static', filename='images/code.jpg') }}" alt="coding">
